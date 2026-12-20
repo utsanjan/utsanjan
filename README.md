@@ -1,6 +1,6 @@
 ### Hello world! <a href="#"><img src="https://cutt.ly/bejwPyFP" width="16"></a> <a href="#"><img src="https://cutt.ly/AejwPXxy" width="18"/></a>
 
-I'm **Utsanjan**, a Senior Data Analyst with an **MBA in Business Analytics**, based out of India. I turn messy data into answers people can actually trust, and occasionally into a chart that ends a meeting early. These days I'm focused on:
+I'm **Utsanjan**, a Senior Data Analyst based out of India. I turn messy data into answers people can actually trust, and occasionally into a chart that ends a meeting early. These days I'm focused on:
 - Growing my tech community through my [**YouTube**](https://www.youtube.com/@DynaSage) **channel**
 - Building [**DynaSage**](https://www.dynasage.com/) - visit our [**Blog**](https://blog.dynasage.com/) for tech articles
 
@@ -12,9 +12,9 @@ I'm **Utsanjan**, a Senior Data Analyst with an **MBA in Business Analytics**, b
 ---
 
 **A bit more about me:**
-- Graduated with a **B.Tech in Computer Science and Engineering**
 - Have a deep passion for **data science** and everything analytics-related
 - Learning **UI/UX design** to create better user-friendly tools and experiences
+- Did my **B.Tech in Computer Science and Engineering**, then an **MBA in Business Analytics**
 
 When I'm not working with data or learning design, you'll probably find me creating content or experimenting with new ideas. Feel free to check out my repositories, or [connect](https://beacons.ai/utsanjan) with me!
 
